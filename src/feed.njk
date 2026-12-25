@@ -1,0 +1,25 @@
+---
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.title }}</title>
+  <link href="{{ '/' | webUrl }}"/>
+  <link rel="self" href="{{ '/feed.xml' | webUrl }}"/>
+  <id>{{ "/" | webUrl }}</id>
+  <author><name>{{ site.author }}</name></author>
+  <updated>{{ (library.published[0].date if library.published | length else page.date) | isoDate }}</updated>
+{%- for post in library.published %}
+  <entry>
+    <title>{{ post.title }}</title>
+    <link href="{{ post.url | webUrl }}"/>
+    <id>{{ post.url | webUrl }}</id>
+    <published>{{ post.date | isoDate }}</published>
+    <updated>{{ post.date | isoDate }}</updated>
+    {%- if post.description %}
+    <summary>{{ post.description }}</summary>
+    {%- endif %}
+    <content type="html">{{ post.body | markdown | absoluteUrls }}</content>
+  </entry>
+{%- endfor %}
+</feed>

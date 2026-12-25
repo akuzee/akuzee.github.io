@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: writing
+description: "Writing by Adam Kuzee, here and elsewhere."
+---
+<div class="container">
+  <div class="page">
+    <div class="page__intro stack">
+      <h1>writing</h1>
+      <p>My personal Substack is at <a href="{{ site.substack }}">adamkuzee.substack.com</a>.</p>
+    </div>
+    <div class="items">
+      {% for item in library.writing %}{% include "item.njk" %}{% endfor %}
+    </div>
+  </div>
+</div>

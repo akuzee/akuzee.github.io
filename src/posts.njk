@@ -1,0 +1,24 @@
+---
+layout: base.njk
+pagination:
+  data: library.posts
+  size: 1
+  alias: post
+permalink: "{{ post.url }}"
+---
+<div class="container">
+  <article class="page post stack">
+    <h1>{{ post.title }}</h1>
+    {% if post.date %}<p>{{ post.date | longDate }}</p>{% endif %}
+    {% if post.state == "public-draft" %}
+    <p>This is a draft. <a href="/public-drafts/">Back to public drafts</a></p>
+    {% elif post.state == "draft" %}
+    <p><span class="marker">draft</span> Only visible in this local preview.</p>
+    {% elif post.state == "scheduled" %}
+    <p><span class="marker">scheduled</span> Goes live {{ post.date | dateTime }}. Only visible in this local preview.</p>
+    {% endif %}
+    <div class="prose">
+{{ post.body | markdown | safe }}
+    </div>
+  </article>
+</div>

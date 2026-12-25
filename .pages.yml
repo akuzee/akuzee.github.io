@@ -1,0 +1,139 @@
+# Settings for the editor at https://app.pagescms.org
+media:
+  - name: images
+    label: Images
+    input: src/assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+  - name: post-images
+    label: Post images
+    input: src/assets/images/posts
+    output: /assets/images/posts
+    categories: [image]
+    rename: safe
+
+settings:
+  content:
+    merge: true
+
+components:
+  links:
+    label: Links
+    description: The first link is the main one.
+    type: object
+    list: true
+    fields:
+      - { name: label, label: Text, type: string, required: true }
+      - { name: url, label: Address, type: string, required: true }
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    subfolders: false
+    view:
+      fields: [title, status, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: status
+        label: Status
+        description: "**Draft** is not on the site. **Public draft** is only on the easter egg page. **Published** goes live at the date below."
+        type: select
+        required: true
+        default: draft
+        options:
+          values:
+            - { value: draft, label: Draft }
+            - { value: public-draft, label: Public draft }
+            - { value: published, label: Published }
+      - name: date
+        label: Date
+        description: New York time. Pick a future time to schedule the post.
+        type: date
+        required: true
+        options:
+          time: true
+          timezone: America/New_York
+      - { name: description, label: Description, description: One or two sentences for the writing page., type: text }
+      - name: image
+        label: Image
+        type: image
+        options: { media: post-images }
+      - { name: alt, label: Image description, description: What the image shows. For people who can't see it., type: string }
+      - name: body
+        label: Text
+        type: rich-text
+        options: { media: post-images }
+
+  - name: writing
+    label: Writing elsewhere
+    type: collection
+    path: src/content/writing
+    filename: "{primary}.md"
+    subfolders: false
+    view:
+      fields: [title, source, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: source, label: Where it was published, type: string }
+      - { name: link, label: Link, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - name: image
+        label: Screenshot
+        type: image
+        options: { media: images, path: src/assets/images/writing }
+      - { name: alt, label: Screenshot description, type: string }
+
+  - name: research
+    label: Research
+    type: collection
+    path: src/content/research
+    filename: "{primary}.md"
+    subfolders: false
+    view:
+      fields: [title, venue, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: authors, label: Authors, type: string }
+      - { name: venue, label: Venue, type: string }
+      - { name: description, label: Description, type: text }
+      - name: image
+        label: Screenshot
+        type: image
+        options: { media: images, path: src/assets/images/research }
+      - { name: alt, label: Screenshot description, type: string }
+      - { name: links, component: links }
+
+  - name: fun
+    label: For fun
+    type: collection
+    path: src/content/fun
+    filename: "{primary}.md"
+    subfolders: false
+    view:
+      fields: [title, kind, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: order, label: Order, description: Lower numbers come first., type: number }
+      - name: kind
+        label: Kind
+        type: select
+        required: true
+        default: project
+        options: { values: [music, project] }
+      - { name: description, label: Description, type: text }
+      - name: image
+        label: Screenshot
+        type: image
+        options: { media: images, path: src/assets/images/fun }
+      - { name: alt, label: Screenshot description, type: string }
+      - { name: links, component: links }

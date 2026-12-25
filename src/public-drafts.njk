@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: public drafts
+description: "Drafts by Adam Kuzee."
+noindex: true
+---
+<div class="container">
+  <div class="page">
+    <div class="page__intro prose">
+      <h1>public drafts</h1>
+      <p>Congrats! You found my <strong>easter egg page</strong> &#8211; all of the drafts I&#8217;ve made public!</p>
+      <p>I made this page just to get more of my writing out of text-editor purgatory and into the real world. The goal is to publish all of these eventually, but the current versions haven&#8217;t earned my seal of approval yet.</p>
+      {% if library.publicDrafts | length %}
+      <ul>
+        {% for post in library.publicDrafts %}<li><a href="{{ post.url }}">{{ post.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,4 @@
+<article class="item">
+  {% include "item-text.njk" %}
+  {% if item.image %}<img class="screenshot" src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+</article>
