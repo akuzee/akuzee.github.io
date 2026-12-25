@@ -84,6 +84,33 @@
 .item__links { display: flex; flex-wrap: wrap; gap: 0 var(--space-1); padding: 0; list-style: none; }
 .screenshot { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 
+/* Figures from papers keep their own shape */
+.figure { width: 100%; max-width: 480px; }
+
+/* Home: short bio on the left, work on the right -------- */
+.home {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 3.4fr;
+  gap: var(--space-3);
+  align-items: start;
+  padding-block: calc(var(--space-3) / 2);
+}
+.home p { text-wrap: pretty; }
+.home__links { padding: 0; list-style: none; }
+.home__links li + li { margin-top: 0.4em; }
+.home__work { display: grid; row-gap: var(--space-3); min-width: 0; }
+.home__work .item { column-gap: var(--space-2); }
+.home__work .item img { order: -1; }
+
+@media (max-width: 1023px) {
+  .home__work .item { grid-template-columns: 1fr; }
+}
+@media (max-width: 781px) {
+  .home { grid-template-columns: 1fr; }
+  .home__links { display: flex; flex-wrap: wrap; gap: 0 var(--space-1); }
+  .home__links li + li { margin-top: 0; }
+}
+
 /* Tiles: the project grid on the for fun page ----------- */
 .tiles {
   display: grid;

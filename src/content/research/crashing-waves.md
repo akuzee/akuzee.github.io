@@ -5,7 +5,7 @@ authors: "Matthias Mertens, Adam Kuzee, Brittany S. Harris, Harry Lyu, Wensu Li,
 venue: "Working paper, arXiv 2604.01363"
 description: "We had experienced workers grade AI output on thousands of text-based job tasks, for over 60,000 evaluations in total. Success rates fell slowly as tasks got longer, and newer models improved by similar amounts on short and long ones."
 image: /assets/images/research/crashing-waves.webp
-alt: "Chart from the paper. AI success rate declines gently as tasks take humans longer, from one minute to two weeks, and the line for 2025 models sits above the line for 2023-2024 models at every length."
+alt: "Two diagrams of AI success rate against task length. In “Crashing Waves” a steep curve shifts right, so some tasks improve a lot and others barely. In “Rising Tides” a gently sloping line moves up by a similar amount everywhere."
 links:
   - label: "arXiv"
     url: "https://arxiv.org/abs/2604.01363"

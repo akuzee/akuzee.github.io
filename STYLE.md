@@ -30,7 +30,8 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 
 - Spacing moves in 25px steps (`--space-1` to `--space-5`) and shrinks on small screens. Use these instead of one-off values.
 - Side margins are `--space-3` (75px on desktop). Content is at most 1440px wide.
-- **Split** (home page): two equal columns lined up at the top, text on the left, photos on the right.
+- **Home:** short bio and links in a narrow left column, papers and the three newest pieces of writing on the right, image beside text.
+- **Split** (about page): two equal columns lined up at the top, text on the left, photos on the right.
 - **Items** (research, writing, music): the same two columns, one row per entry, lined up at the top. An entry without a screenshot leaves the right side empty.
 - **Tiles** (projects): two per row, screenshot above text.
 - **Posts:** a single column of `--width-text` (620px).
@@ -38,12 +39,12 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 
 ## Images
 
-- Screenshots are 16:10, saved as `.webp` or `.jpg` at 1200x750, under about 200KB. Other shapes are cropped from the bottom.
+- Screenshots are 16:10, saved as `.webp` or `.jpg` at 1200x750, under about 200KB. Other shapes are cropped from the bottom. Figures on research items are the exception: they keep their own shape.
 - Every image gets an `alt` text that says what it shows.
 
 ## Breakpoints
 
-- **781px and below:** columns stack. The home page puts text first, items and tiles put the screenshot first.
+- **781px and below:** columns stack. The home and about pages put the bio first, items and tiles put the screenshot first.
 - **599px and below:** the navigation becomes a full-screen menu, and the carousel arrows hide (swipe or use the dots).
 
 ## Interactions

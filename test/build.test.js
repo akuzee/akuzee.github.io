@@ -75,6 +75,7 @@ test("published posts and public drafts appear only where they should", (t) => {
     "assets/images/posts/zzlivepost-inline.png",
     "assets/images/posts/zzlivepost.png",
     "feed.xml",
+    "index.html",
     "posts/zzlivepost/index.html",
     "sitemap.xml",
     "writing/index.html",
@@ -125,7 +126,7 @@ I keep images in /assets/images/posts/ and [here](/assets/images/posts/).
 
 test("the site builds with no content at all", (t) => {
   const site = build(t, {});
-  for (const page of ["index.html", "research/index.html", "writing/index.html", "for-fun/index.html", "public-drafts/index.html", "404.html"]) {
+  for (const page of ["index.html", "about/index.html", "research/index.html", "writing/index.html", "for-fun/index.html", "public-drafts/index.html", "404.html"]) {
     assert.ok(site[page], page);
   }
 });
