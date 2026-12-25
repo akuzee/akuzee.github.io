@@ -20,6 +20,7 @@
   font-weight: var(--weight-site-title);
   line-height: var(--leading-ui);
 }
+.site-title__say { font-size: var(--text-small); font-weight: var(--weight-body); }
 .site-title a, .site-nav a { text-decoration: none; }
 .site-nav ul {
   display: flex;

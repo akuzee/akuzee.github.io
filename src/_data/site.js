@@ -1,5 +1,6 @@
 export default {
   title: "adam kuzee.",
+  pronunciation: "ku-zay",
   tagline: "where i write.",
   author: "Adam Kuzee",
   url: "https://akuzee.github.io",
