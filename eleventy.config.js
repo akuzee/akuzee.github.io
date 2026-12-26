@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { decodeHTML } from "entities";
@@ -51,6 +52,9 @@ export default function (config) {
   config.on("eleventy.after", copyPostImages);
 
   config.addFilter("markdown", (text) => md.render(text ?? ""));
+  // A changed stylesheet or script gets a new address, so nobody sees a new page with an old saved one.
+  config.addFilter("versioned", (url) =>
+    `${url}?v=${crypto.createHash("sha256").update(fs.readFileSync(path.join("src", url))).digest("hex").slice(0, 10)}`);
   config.addFilter("webUrl", webUrl);
   config.addFilter("absoluteUrls", (html) => html.replace(/\b(href|src)="\/(?!\/)/g, `$1="${site.url}/`));
   config.addFilter("joinText", (parts) => parts.filter(Boolean).join(", "));

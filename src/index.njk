@@ -4,14 +4,14 @@ description: "Adam Kuzee works at MIT, supporting research on the automation of 
 ---
 <div class="container">
   <h1 class="visually-hidden">Adam Kuzee</h1>
-  <div class="home">
+  <div class="split home">
     <!-- SHORT BIO -->
     <div class="stack">
       <p>I currently work at MIT, where I support research and analysis on the automation of labor and firm adoption of advanced technologies.</p>
       <p>In the past, I&#8217;ve contributed to research on AI policy, forecasting, and risks from emerging tech at the Forecasting Research Institute, assisted senior NatSec scholars at the Hudson Institute, and worked on a biosecurity workshop at the Brown Pandemic Center.</p>
       <p>My non-academic interests are broad, but they center around meta-science, tech, security, ethics, and squeezing everything you can out of life.</p>
       <p><a href="/about/">more about me</a></p>
-      <p><a class="home__lab" href="https://futuretech.mit.edu/team/adam-kuzee"><img src="/assets/images/mit-futuretech.webp" width="774" height="116" alt="MIT FutureTech"></a></p>
+      <p><a class="home__lab" href="https://futuretech.mit.edu/team/adam-kuzee"><img src="/assets/images/mit-futuretech.webp" width="147" height="22" alt="MIT FutureTech"></a></p>
       <ul class="home__links">
         {%- for link in site.links %}
         <li>{% include "icon-link.njk" %}</li>
@@ -19,13 +19,13 @@ description: "Adam Kuzee works at MIT, supporting research on the automation of 
       </ul>
     </div>
 
-    <!-- MAIN PHOTO: fills the first screen, so the work starts below it -->
-    <img class="home__photo" src="/assets/images/talk.webp" width="1862" height="1038" alt="Adam speaking at a podium on a conference stage, one arm out toward the screen" fetchpriority="high">
+    <!-- MAIN PHOTO: the work starts below the first screen -->
+    <img class="home__photo" src="/assets/images/talk-square.webp" width="810" height="810" alt="Adam speaking at a podium on a conference stage, one arm out toward the screen" fetchpriority="high">
+  </div>
 
-    <!-- WORK: every paper, then the three newest pieces of writing -->
-    <div class="home__work">
-      {% for item in library.research %}{% include "item.njk" %}{% endfor %}
-      {% for item in library.writing %}{% if loop.index <= 3 %}{% include "item.njk" %}{% endif %}{% endfor %}
-    </div>
+  <!-- WORK: every paper, then the three newest pieces of writing -->
+  <div class="items">
+    {% for item in library.research %}{% include "item.njk" %}{% endfor %}
+    {% for item in library.writing %}{% if loop.index <= 3 %}{% include "item.njk" %}{% endif %}{% endfor %}
   </div>
 </div>

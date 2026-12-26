@@ -130,3 +130,8 @@ test("the site builds with no content at all", (t) => {
     assert.ok(site[page], page);
   }
 });
+
+test("stylesheets and scripts carry a version, so a new page never uses an old saved one", () => {
+  const base = fs.readFileSync("src/_includes/base.njk", "utf8");
+  assert.doesNotMatch(base, /(?:href|src)="\/(?:css|js)\//);
+});
