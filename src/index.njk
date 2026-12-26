@@ -15,6 +15,9 @@ description: "Adam Kuzee works at MIT, supporting research on the automation of 
       </ul>
     </div>
 
+    <!-- MAIN PHOTO: fills the first screen, so the work starts below it -->
+    <img class="home__photo" src="/assets/images/talk.webp" width="1862" height="1038" alt="Adam speaking at a podium on a conference stage, one arm out toward the screen" fetchpriority="high">
+
     <!-- WORK: every paper, then the three newest pieces of writing -->
     <div class="home__work">
       {% for item in library.research %}{% include "item.njk" %}{% endfor %}
