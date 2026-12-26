@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 {%- set pageTitle = title or post.title %}
-{%- set fullTitle = (pageTitle ~ " – adam kuzee.") if pageTitle else (site.title ~ " – " ~ site.tagline) %}
+{%- set fullTitle = (pageTitle ~ " – adam kuzee.") if pageTitle else site.homeTitle %}
 {%- set summary = description or post.description or ("A " ~ ("draft" if post.state == "public-draft" else "post") ~ " by Adam Kuzee.") %}
 {%- set image = (post.image or site.image) | webUrl %}
 <head>
@@ -15,7 +15,7 @@
   <link rel="canonical" href="{{ page.url | webUrl }}">
   <meta property="og:type" content="{{ 'article' if post else 'website' }}">
   <meta property="og:site_name" content="{{ site.title }}">
-  <meta property="og:title" content="{{ pageTitle or site.title }}">
+  <meta property="og:title" content="{{ pageTitle or site.homeTitle }}">
   <meta property="og:description" content="{{ summary }}">
   <meta property="og:url" content="{{ page.url | webUrl }}">
   <meta property="og:image" content="{{ image }}">

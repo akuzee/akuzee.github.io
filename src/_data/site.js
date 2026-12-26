@@ -1,9 +1,13 @@
+// The site's address. Every canonical link, the sitemap and the search engine data use it.
+const url = "https://akuzee.github.io";
+
 export default {
   title: "adam kuzee.",
   pronunciation: "ku-zay",
-  tagline: "where i write.",
+  // The home page's title in search results and browser tabs. The full name comes first so name searches match.
+  homeTitle: "Adam Kuzee – AI and labor research at MIT",
   author: "Adam Kuzee",
-  url: "https://akuzee.github.io",
+  url,
   substack: "https://adamkuzee.substack.com",
   // Home page links. With an icon (an SVG path on a 24x24 grid) a link shows as a logo, without one as words.
   links: [
@@ -19,11 +23,11 @@ export default {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Adam Kuzee",
-    url: "https://akuzee.github.io/",
-    image: "https://akuzee.github.io/assets/images/talk.webp",
+    url: `${url}/`,
+    image: `${url}/assets/images/talk.webp`,
     affiliation: { "@type": "Organization", name: "Massachusetts Institute of Technology" },
     alumniOf: { "@type": "CollegeOrUniversity", name: "Brown University" },
-    sameAs: ["https://www.linkedin.com/in/adam-kuzee-759738221/", "https://adamkuzee.substack.com", "https://github.com/akuzee", "https://x.com/adamkuzee"],
+    sameAs: ["https://ide.mit.edu/people/adam-kuzee/", "https://futuretech.mit.edu/team/adam-kuzee", "https://www.linkedin.com/in/adam-kuzee-759738221/", "https://adamkuzee.substack.com", "https://github.com/akuzee", "https://x.com/adamkuzee"],
   },
   image: "/assets/images/slide-1.jpg",
   nav: [
