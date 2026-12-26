@@ -10,7 +10,7 @@ Posts are written in a separate private repo, `site-drafts`, which copies each o
 
 ## Everything else
 
-Papers, writing published elsewhere and the for fun page are files in `src/content/research`, `writing` and `fun`. Edit them in a text editor, or in [Pages CMS](https://app.pagescms.org) if its GitHub app is installed on this repo. The home page bio is in `src/index.njk`, the longer one in `src/about.njk`, and the profile links in `src/_data/site.js`.
+Papers, writing published elsewhere, projects and the for fun page are files in `src/content/research`, `writing` and `fun`. In `fun`, `kind: project` goes on the projects page, and `game` and `music` go on the for fun page. Edit them in a text editor, or in [Pages CMS](https://app.pagescms.org) if its GitHub app is installed on this repo. The home page bio is in `src/index.njk`, the longer one in `src/about.njk`, and the profile links in `src/_data/site.js`.
 
 To update the CV, replace `src/assets/adam-kuzee-cv.pdf`.
 

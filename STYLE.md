@@ -33,7 +33,7 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 - **Home:** short bio and links in a narrow left column, papers and the three newest pieces of writing on the right, image beside text.
 - **Split** (about page): two equal columns lined up at the top, text on the left, photos on the right.
 - **Items** (research, writing, music): the same two columns, one row per entry, lined up at the top. An entry without a screenshot leaves the right side empty.
-- **Tiles** (projects): two per row, screenshot above text.
+- **Tiles** (projects, for fun): two per row, screenshot above text.
 - **Posts:** a single column of `--width-text` (620px).
 - A large empty gap separates the content from the footer.
 

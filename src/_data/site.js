@@ -17,6 +17,7 @@ export default {
   nav: [
     { label: "research", url: "/research/" },
     { label: "writing", url: "/writing/" },
+    { label: "projects", url: "/projects/" },
     { label: "for fun", url: "/for-fun/" },
     { label: "about me", url: "/about/" },
   ],

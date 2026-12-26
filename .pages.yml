@@ -66,7 +66,7 @@ content:
       - { name: links, component: links }
 
   - name: fun
-    label: For fun
+    label: Projects and for fun
     type: collection
     path: src/content/fun
     filename: "{primary}.md"
@@ -79,10 +79,11 @@ content:
       - { name: order, label: Order, description: Lower numbers come first., type: number }
       - name: kind
         label: Kind
+        description: Projects go on the projects page. Games and music go on the for fun page.
         type: select
         required: true
         default: project
-        options: { values: [music, project] }
+        options: { values: [project, game, music] }
       - { name: description, label: Description, type: text }
       - name: image
         label: Screenshot

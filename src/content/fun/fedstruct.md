@@ -1,8 +1,8 @@
 ---
 title: "fedstruct"
-order: 60
+order: 30
 kind: "project"
-description: "Org chart of the federal government that opens up office by office until you get to the people in the jobs. Every fact links to the government source it came from."
+description: "An org chart of the federal government that opens up office by office, to help people understand how it’s built and what it does. Includes individual offices and the people holding them, from public records."
 image: /assets/images/fun/fedstruct.webp
 alt: "fedstruct open on NASA, with cards for Kennedy, Langley, Ames and other centers and the officials listed under each one."
 links:

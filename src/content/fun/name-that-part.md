@@ -1,8 +1,8 @@
 ---
-title: Part Games
-order: 40
-kind: project
-description: "Map Games on 3D models. If you miss a part three times, it flashes red until you click it."
+title: "What everything is made of"
+order: 80
+kind: "game"
+description: "Learn and remember the names of the parts of everything, from cars to cells to the human body."
 image: /assets/images/fun/name-that-part.webp
 alt: "A 3D skeleton partway through a quiz, with solved bones in green and yellow and a prompt to find the lumbar vertebrae"
 links:

@@ -112,7 +112,7 @@
   .home__links li + li { margin-top: 0; }
 }
 
-/* Tiles: the project grid on the for fun page ----------- */
+/* Tiles: the grid on the projects and for fun pages ------ */
 .tiles {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -1,8 +1,8 @@
 ---
-title: Taxonomy Games
-order: 30
-kind: project
-description: "Games for learning job and industry codes like SOC and NAICS. The screenshot is a race between two occupations, played with the arrow keys and Enter."
+title: "Learn the shape of the economy"
+order: 90
+kind: "game"
+description: "Get familiar with how economic activity is indexed: occupations, industries, products, work processes and more."
 image: /assets/images/fun/taxonomy-games.webp
 alt: "A board of color-coded occupation groups with the Management group open, during a race to Public Relations and Fundraising Managers"
 links:

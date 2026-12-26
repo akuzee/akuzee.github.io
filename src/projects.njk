@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: projects
+description: "Things built by Adam Kuzee."
+---
+<div class="container">
+  <div class="page">
+    <h1>projects</h1>
+    <div class="tiles">
+      {% for item in library.fun %}{% if item.kind != "game" and item.kind != "music" %}
+      <article class="tile">
+        {% if item.image %}<img class="screenshot" src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy">{% endif %}
+        {% include "item-text.njk" %}
+      </article>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</div>

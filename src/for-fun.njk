@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: for fun
-description: "Music and side projects by Adam Kuzee."
+description: "Music and learning games by Adam Kuzee."
 ---
 <div class="container">
   <div class="page">
@@ -10,7 +10,7 @@ description: "Music and side projects by Adam Kuzee."
       {% for item in library.fun %}{% if item.kind == "music" %}{% include "item.njk" %}{% endif %}{% endfor %}
     </div>
     <div class="tiles">
-      {% for item in library.fun %}{% if item.kind != "music" %}
+      {% for item in library.fun %}{% if item.kind == "game" %}
       <article class="tile">
         {% if item.image %}<img class="screenshot" src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy">{% endif %}
         {% include "item-text.njk" %}
