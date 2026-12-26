@@ -1,4 +1,9 @@
 <article class="item">
   {% include "item-text.njk" %}
+  {% if item.figure %}<div class="item__media">{% endif %}
   {% if item.image %}<img class="{{ 'figure' if item.authors else 'screenshot' }}" src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+  {% if item.figure %}<figure class="item__figure">
+    <img src="{{ item.figure }}" alt="{{ item.figureAlt }}" loading="lazy">
+    {% if item.figureCaption %}<figcaption>{{ item.figureCaption }}</figcaption>{% endif %}
+  </figure></div>{% endif %}
 </article>

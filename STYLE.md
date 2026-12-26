@@ -20,7 +20,7 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 
 ## The look
 
-- **Mood:** minimal, text first, lots of white space. No borders, shadows, cards or accent color.
+- **Mood:** minimal, text first, lots of white space. No shadows, cards or accent color, and only one line: the thick near-black bar under the header.
 - **Color:** near-black `#1e1e1e` on white. Photos and screenshots supply all the color.
 - **Type:** Inter throughout. Contrast comes from size, not weight: 60px page headings and 24px item titles at weight 500, above 16px body text at weight 400, line height 1.65.
 - **Voice:** page titles and navigation are lowercase, and the site title ends with a period. Papers and posts keep their own capitalization.

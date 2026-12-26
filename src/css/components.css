@@ -13,7 +13,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-block: var(--space-2);
+  padding-block: var(--space-2) var(--space-1);
+  border-bottom: var(--line) solid var(--color-text);
 }
 .site-title {
   font-size: var(--text-medium);
@@ -86,10 +87,16 @@
 .screenshot { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 
 /* Figures from papers keep their own shape */
-.figure { width: 100%; max-width: 480px; }
+.figure { width: 100%; }
+
+/* A second, smaller picture under the screenshot */
+.item__media { min-width: 0; }
+.item__figure { margin: var(--space-1) 0 0; }
+.item__figure img { display: block; width: 100%; }
+.item__figure figcaption { margin-top: calc(var(--space-1) / 2); }
 
 /* Home: the split section with a bio and photo fills the first screen, then the work */
-.home { min-height: min(100svh - 132px, 860px); } /* 132px is the header */
+.home { min-height: min(100svh - 112px, 860px); } /* 112px is the header */
 .home p { max-width: var(--width-text); text-wrap: pretty; }
 .home__photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .home__lab img { display: block; }
@@ -117,7 +124,7 @@
   .item, .tiles { grid-template-columns: 1fr; }
   .items, .tiles { row-gap: var(--space-5); }
   .tiles { margin-top: var(--space-5); }
-  .item .screenshot { order: -1; }
+  .item > .screenshot, .item__media { order: -1; }
 }
 
 /* Marker: "draft" and "scheduled", local preview only --- */

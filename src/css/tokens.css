@@ -40,4 +40,5 @@
   --width-wide: 1440px;
   --width-text: 620px;
   --radius: 0;
+  --line: 6px;                   /* the bar under the header */
 }
