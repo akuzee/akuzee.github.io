@@ -1,11 +1,11 @@
 ---
-title: "Daily Reads"
+title: "Single Reader"
 order: 20
 kind: "project"
-description: "The few things most worth reading today, picked by Claude to fit your taste. It learns what you like as you go."
-image: /assets/images/fun/daily-reads.webp
-alt: "The Daily Reads page on a dark background, with colored columns for papers, field writing, good writing, podcasts and a backlog"
+description: "Check one source for all the content you want to see from across the internet. A one-stop shop with a daily brief and recommendations based on exactly what you’re looking for."
+image: /assets/images/fun/single-reader.webp
+alt: "The Single Reader page: today’s picks at the top, then color-coded columns for papers, field writing, good writing and a backlog"
 links:
   - label: "code"
-    url: "https://github.com/akuzee/daily-reads"
+    url: "https://github.com/akuzee/single-reader"
 ---

@@ -1,0 +1,22 @@
+---
+pagination: { data: moved, size: 1, alias: page_ }
+moved:
+  - { from: map-games, to: last-geography-game-ever-made }
+  - { from: name-that-part, to: parts-of-things }
+  - { from: taxonomy-games, to: shape-of-economy }
+  - { from: top-hits-atlas, to: mapping-popular-culture }
+permalink: "/{{ page_.from }}/index.html"
+---
+{# Old addresses of renamed projects. GitHub doesn't forward these itself. #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ site.url }}/{{ page_.to }}/">
+  <script>location.replace("/{{ page_.to }}/" + location.search + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=/{{ page_.to }}/"></noscript>
+</head>
+<body><p><a href="/{{ page_.to }}/">This page has moved.</a></p></body>
+</html>
