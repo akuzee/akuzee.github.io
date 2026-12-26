@@ -55,11 +55,6 @@
   <footer class="site-footer">
     {%- if page.url != "/" %}
     <p class="site-footer__email">adamkuzee@gmail.com</p>
-    <ul class="social-links">
-      {%- for link in site.links %}{% if link.label in ["Twitter", "LinkedIn", "GitHub"] %}
-      <li>{% include "icon-link.njk" %}</li>
-      {%- endif %}{% endfor %}
-    </ul>
     {%- endif %}
     <a class="site-footer__hidden-link" href="/public-drafts/">what’s this?</a>
   </footer>

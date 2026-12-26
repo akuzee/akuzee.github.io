@@ -69,7 +69,7 @@
   .split { grid-template-columns: 1fr; row-gap: var(--space-2); }
 }
 
-/* Items: a screenshot beside its details (research, writing, music) */
+/* Items: a screenshot beside its details (research, writing) */
 .page { padding-block: calc(var(--space-3) / 2); }
 .page__intro { max-width: var(--width-text); }
 .items { display: grid; row-gap: var(--space-3); margin-top: var(--space-2); }
@@ -107,7 +107,7 @@
 .home__links, .home__icons { padding: 0; list-style: none; }
 .home__links li + li { margin-top: 0.4em; }
 .home__icons { display: flex; flex-wrap: wrap; gap: 12px 20px; }
-.home__icons a, .social-links a, .home__lab img { display: block; }
+.home__icons a { display: block; }
 .home__work { display: grid; row-gap: var(--space-3); min-width: 0; }
 .home__work .item { column-gap: var(--space-2); }
 .home__work .item > img, .home__work .item__media { order: -1; }
@@ -239,18 +239,10 @@
 
 /* Footer ------------------------------------------------ */
 .site-footer {
-  margin-top: calc(141px + var(--space-5));
-  padding: var(--space-4) var(--space-2) calc(var(--space-4) + 46px);
+  margin-top: var(--space-3);
+  padding: 0 var(--space-2) var(--space-1);
 }
 .site-footer__email { text-align: center; }
-.social-links {
-  display: flex;
-  justify-content: space-between;
-  width: 25%;
-  margin: var(--space-1) auto 0;
-  padding: 0;
-  list-style: none;
-}
-.home__icons svg, .social-links svg { fill: currentColor; transition: transform 0.1s ease; }
-.home__icons a:hover svg, .social-links a:hover svg { transform: scale(1.1); }
+.home__icons svg { fill: currentColor; transition: transform 0.1s ease; }
+.home__icons a:hover svg { transform: scale(1.1); }
 .site-footer__hidden-link { color: var(--color-faint); font-size: 10px; text-decoration: none; }

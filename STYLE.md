@@ -32,10 +32,10 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 - Side margins are `--space-3` (75px on desktop). Content is at most 1440px wide.
 - **Home:** a narrow bio with links on the left. On the right, a photo across the full column, then papers and the three newest pieces of writing.
 - **Split** (about page): two equal columns lined up at the top, text on the left, photos on the right.
-- **Items** (research, writing, music): the same two columns, one row per entry, lined up at the top. An entry without a screenshot leaves the right side empty.
+- **Items** (research, writing): the same two columns, one row per entry, lined up at the top. An entry without a screenshot leaves the right side empty.
 - **Tiles** (projects, for fun): two per row, screenshot above text.
 - **Posts:** a single column of `--width-text` (620px).
-- A large empty gap separates the content from the footer. The home page footer leaves out the email and logos, since they are already at the top.
+- The footer sits `--space-3` below the content. The footer is just the email address, and the home page leaves that out too. Logos appear only in the home page bio.
 
 ## Images
 

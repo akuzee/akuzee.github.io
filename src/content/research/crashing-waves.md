@@ -4,8 +4,8 @@ date: 2026-04-01
 authors: "Matthias Mertens, Adam Kuzee, Brittany S. Harris, Harry Lyu, Wensu Li, Jonathan Rosenfeld, Meiri Anto, Martin Fleming, Neil Thompson"
 venue: "Working paper, arXiv 2604.01363"
 description: "We had experienced workers grade AI output on thousands of text-based job tasks, for over 60,000 evaluations in total. Success rates fell slowly as tasks got longer, and newer models improved by similar amounts on short and long ones."
-image: /assets/images/research/time-savings-by-job-family.webp
-alt: "Figure 2 of the paper: the share of each job family’s tasks where AI could save at least 10% of the time, from 94% for computer and mathematical jobs to 18% for construction and extraction"
+image: /assets/images/research/success-by-task-length.webp
+alt: "Figure 3 of the paper: the share of AI responses rated sufficient, average or superior, against how long the task takes a person. All three lines slope gently down from one minute to two weeks."
 links:
   - label: "arXiv"
     url: "https://arxiv.org/abs/2604.01363"

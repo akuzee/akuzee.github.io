@@ -1,12 +1,12 @@
 ---
 title: "Shape of the economy"
-order: 90
-kind: "game"
+order: 35
+kind: "project"
 description: "See what the economy is made of and how big each part is: jobs, industries, spending, trade and wealth, for the US and the world."
 image: /assets/images/fun/shape-of-economy.webp
 alt: "A pie chart of 156 million US jobs by industry, led by health care at 16 percent"
 links:
-  - label: play
+  - label: open
     url: https://akuzee.github.io/shape-of-economy/
   - label: code
     url: https://github.com/akuzee/shape-of-economy
