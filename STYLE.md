@@ -30,7 +30,7 @@ A rebuild of https://adamkuzee.wordpress.com/ as a static site made with [Eleven
 
 - Spacing moves in 25px steps (`--space-1` to `--space-5`) and shrinks on small screens. Use these instead of one-off values.
 - Side margins are `--space-3` (75px on desktop). Content is at most 1440px wide.
-- **Home:** a split section with the bio, logo links and a square photo fills the first screen. Papers and the three newest pieces of writing follow as items.
+- **Home:** a narrow bio with links on the left. On the right, a photo across the full column, then papers and the three newest pieces of writing.
 - **Split** (about page): two equal columns lined up at the top, text on the left, photos on the right.
 - **Items** (research, writing, music): the same two columns, one row per entry, lined up at the top. An entry without a screenshot leaves the right side empty.
 - **Tiles** (projects, for fun): two per row, screenshot above text.

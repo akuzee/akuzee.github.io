@@ -13,7 +13,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-block: var(--space-2) var(--space-1);
+  padding-block: var(--space-2) 8px;
   border-bottom: var(--line) solid var(--color-text);
 }
 .site-title {
@@ -95,16 +95,31 @@
 .item__figure img { display: block; width: 100%; }
 .item__figure figcaption { margin-top: calc(var(--space-1) / 2); }
 
-/* Home: the split section with a bio and photo fills the first screen, then the work */
-.home { min-height: min(100svh - 112px, 860px); } /* 112px is the header */
-.home p { max-width: var(--width-text); text-wrap: pretty; }
-.home__photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
-.home__lab img { display: block; }
-.home__links { display: flex; flex-wrap: wrap; gap: 12px 20px; padding: 0; list-style: none; }
-.home__links a, .social-links a { display: block; }
+/* Home: short bio on the left, a photo and work on the right */
+.home {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 3.4fr;
+  gap: var(--space-3);
+  align-items: start;
+  padding-block: calc(var(--space-3) / 2);
+}
+.home p { text-wrap: pretty; }
+.home__links, .home__icons { padding: 0; list-style: none; }
+.home__links li + li { margin-top: 0.4em; }
+.home__icons { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.home__icons a, .social-links a, .home__lab img { display: block; }
+.home__work { display: grid; row-gap: var(--space-3); min-width: 0; }
+.home__work .item { column-gap: var(--space-2); }
+.home__work .item > img, .home__work .item__media { order: -1; }
+.home__photo { display: block; width: 100%; height: auto; }
 
+@media (max-width: 1023px) {
+  .home__work .item { grid-template-columns: 1fr; }
+}
 @media (max-width: 781px) {
-  .home { min-height: 0; }
+  .home { grid-template-columns: 1fr; }
+  .home__links { display: flex; flex-wrap: wrap; gap: 0 var(--space-1); }
+  .home__links li + li { margin-top: 0; }
 }
 
 /* A quiet aside next to a page heading ------------------ */
@@ -236,6 +251,6 @@
   padding: 0;
   list-style: none;
 }
-.home__links svg, .social-links svg { fill: currentColor; transition: transform 0.1s ease; }
-.home__links a:hover svg, .social-links a:hover svg { transform: scale(1.1); }
+.home__icons svg, .social-links svg { fill: currentColor; transition: transform 0.1s ease; }
+.home__icons a:hover svg, .social-links a:hover svg { transform: scale(1.1); }
 .site-footer__hidden-link { color: var(--color-faint); font-size: 10px; text-decoration: none; }
