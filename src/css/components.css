@@ -112,6 +112,9 @@
   .home__links li + li { margin-top: 0; }
 }
 
+/* A quiet aside next to a page heading ------------------ */
+.h1-aside { font-size: 0.35em; font-weight: var(--weight-body); letter-spacing: normal; white-space: nowrap; }
+
 /* Tiles: the grid on the projects and for fun pages ------ */
 .tiles {
   display: grid;
