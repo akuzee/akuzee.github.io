@@ -3,7 +3,7 @@
 <div class="item__text">
   <h2>{% if url %}<a href="{{ url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
   {% if item.state == "draft" or item.state == "scheduled" %}<p><span class="marker">{{ item.state }}</span></p>{% endif %}
-  {% if item.authors %}<p>{{ item.authors }}</p>{% endif %}
+  {% if item.authors %}<p>{{ item.authors | escape | replace(site.author, "<strong>" ~ site.author ~ "</strong>") | safe }}</p>{% endif %}
   {% set details = [item.venue or item.source, (item.date | longDate) if item.date] | joinText %}
   {% if details %}<p>{{ details }}</p>{% endif %}
   {% if item.description %}<p>{{ item.description }}</p>{% endif %}
