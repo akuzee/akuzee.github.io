@@ -7,7 +7,7 @@ image: /assets/images/fun/map-games.webp
 alt: "A half-finished quiz on a map of Boston neighborhoods, asking the player to click on Back Bay"
 links:
   - label: play
-    url: https://akuzee.github.io/last-geography-game-ever-made/
+    url: https://adamkuzee.github.io/last-geography-game-ever-made/
   - label: code
-    url: https://github.com/akuzee/last-geography-game-ever-made
+    url: https://github.com/adamkuzee/last-geography-game-ever-made
 ---

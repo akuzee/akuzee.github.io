@@ -1,6 +1,6 @@
-# akuzee.github.io
+# adamkuzee.github.io
 
-My website: https://akuzee.github.io/
+My website: https://adamkuzee.github.io/
 
 Posts and pages are text files in `src/content`. When a change lands on the `main` branch, GitHub rebuilds the site, usually within a couple of minutes.
 
@@ -31,7 +31,7 @@ npm run dev     # then open http://localhost:8080
 
 `npm test` checks that hidden posts stay hidden.
 
-If a rebuild fails, for example because of a typo in a file's settings, the site stays as it was. The [Actions tab](https://github.com/akuzee/akuzee.github.io/actions) shows which file caused it.
+If a rebuild fails, for example because of a typo in a file's settings, the site stays as it was. The [Actions tab](https://github.com/adamkuzee/adamkuzee.github.io/actions) shows which file caused it.
 
 ## First-time setup on GitHub
 

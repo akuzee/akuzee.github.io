@@ -7,7 +7,7 @@ image: /assets/images/fun/shape-of-economy.webp
 alt: "A pie chart of 156 million US jobs by industry, led by health care at 16 percent"
 links:
   - label: open
-    url: https://akuzee.github.io/shape-of-economy/
+    url: https://adamkuzee.github.io/shape-of-economy/
   - label: code
-    url: https://github.com/akuzee/shape-of-economy
+    url: https://github.com/adamkuzee/shape-of-economy
 ---

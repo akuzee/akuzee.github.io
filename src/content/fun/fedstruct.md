@@ -7,7 +7,7 @@ image: /assets/images/fun/fedstruct.webp
 alt: "fedstruct open on NASA, with cards for Kennedy, Langley, Ames and other centers and the officials listed under each one."
 links:
   - label: "open"
-    url: "https://akuzee.github.io/fedstruct/"
+    url: "https://adamkuzee.github.io/fedstruct/"
   - label: "code"
-    url: "https://github.com/akuzee/fedstruct"
+    url: "https://github.com/adamkuzee/fedstruct"
 ---

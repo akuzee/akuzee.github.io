@@ -7,7 +7,7 @@ image: /assets/images/fun/everything-is-down.webp
 alt: "Blue coastlines on black, seen through the Earth from New York, with Australia, Africa and Antarctica around a green antipode marker"
 links:
   - label: open
-    url: https://akuzee.github.io/everything-is-down/
+    url: https://adamkuzee.github.io/everything-is-down/
   - label: code
-    url: https://github.com/akuzee/everything-is-down
+    url: https://github.com/adamkuzee/everything-is-down
 ---

@@ -7,5 +7,5 @@ image: /assets/images/fun/composter.webp
 alt: "Diagram: Apple Notes, Voice Memos and the iPhone share sheet feed into Composter, which writes notes into Obsidian."
 links:
   - label: "code"
-    url: "https://github.com/akuzee/composter"
+    url: "https://github.com/adamkuzee/composter"
 ---

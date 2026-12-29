@@ -7,5 +7,5 @@ image: /assets/images/fun/single-reader.webp
 alt: "The Single Reader page: today’s picks at the top, then color-coded columns for papers, field writing, good writing and a backlog"
 links:
   - label: "code"
-    url: "https://github.com/akuzee/single-reader"
+    url: "https://github.com/adamkuzee/single-reader"
 ---

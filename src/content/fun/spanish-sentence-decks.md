@@ -7,7 +7,7 @@ image: /assets/images/fun/spanish-sentence-decks.webp
 alt: "The answer side of a card: \"Cuando suene el teléfono, contesta de inmediato\" with its English translation, and suene marked as the hardest word."
 links:
   - label: "download"
-    url: "https://github.com/akuzee/ultimate-spanish-anki-deck/releases"
+    url: "https://github.com/adamkuzee/ultimate-spanish-anki-deck/releases"
   - label: "code"
-    url: "https://github.com/akuzee/ultimate-spanish-anki-deck"
+    url: "https://github.com/adamkuzee/ultimate-spanish-anki-deck"
 ---
