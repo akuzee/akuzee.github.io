@@ -12,6 +12,9 @@
   {%- if noindex or (post and post.state != "published") %}
   <meta name="robots" content="noindex">
   {%- endif %}
+  {%- if page.url == "/" %}
+  <meta name="google-site-verification" content="JQDfenUxzgy7tUjD_UBKjfQoJYtjI5TDGbUvAs_PK40">
+  {%- endif %}
   <link rel="canonical" href="{{ page.url | webUrl }}">
   <meta property="og:type" content="{{ 'article' if post else 'website' }}">
   <meta property="og:site_name" content="{{ site.title }}">
